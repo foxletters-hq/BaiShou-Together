@@ -1,4 +1,4 @@
-# 白守 Next (BaiShou Next)
+# 白守 · 二代目同行アーカイブ (BaiShou Together · 1.x Archive)
 
 [简体中文](../../README.md) | [繁體中文](README_TW.md) | [English](README_EN.md) | [日本語](README_JA.md)
 
@@ -10,7 +10,11 @@
 
 白守を支えてくださる皆さんに感謝します。参加をご検討の方は、まず下の [コントリビューション](#コントリビューション) をお読みください：**バグ報告とドキュメント修正を最も歓迎**します。バグ修正 PR は状況に応じて受け入れます。**新機能 PR は現時点では受け付けません**—先に Issue で設計を議論してください。
 
-> **ご注意**：以前の Flutter 版クライアント（[Anson-Trio/BaiShou](https://github.com/Anson-Trio/BaiShou)）は**メンテナンスを終了**しました。今後の機能追加・リリースはすべて本リポジトリ **BaiShou-Next**（デスクトップ Electron + モバイル Expo の monorepo）で行います。最新情報は **Star / Watch** をお願いします。
+> [!IMPORTANT]
+> **本リポジトリ（二代目同行リポジトリ・旧 `BaiShou-Next`）は、『白守 2.0』の正式リリースをもって歴史的使命を終え、記念アーカイブとして保存されました。**
+> 1.x 時代に白守と共に歩み、貴重なご提案や開発へのご協力をくださったすべての方々に心より感謝申し上げます！すべての履歴コード・語録・二次創作・1.x リリースはここに永久保存されます。
+> - **現役 2.0 正式版オープンソース本リポジトリ（Windows + Android）：[https://github.com/foxletters-hq/BaiShou](https://github.com/foxletters-hq/BaiShou)**（ぜひ新リポジトリで Star やフィードバックをお寄せください）
+> - **公式サイト（高速ダウンロード・初心者向け図解ガイド）：[https://foxletters.com](https://foxletters.com)**
 
 ---
 

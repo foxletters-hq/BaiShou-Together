@@ -1,4 +1,4 @@
-# 白守 Next (BaiShou Next)
+# 白守 · 二代同行归档仓 (BaiShou Together · 1.x Archive)
 
 [简体中文](README.md) | [繁體中文](docs/3-Project/README_TW.md) | [English](docs/3-Project/README_EN.md) | [日本語](docs/3-Project/README_JA.md)
 
@@ -12,7 +12,11 @@
 
 我们感谢每一位愿意帮助白守的朋友。白守能走到今天，离不开你们的帮助与鞭策。若你愿意参与，请先阅读下方的 [贡献指南](#贡献指南)：**我们最欢迎 Bug 报告与文档改进**；Bug 修复 PR 视情况接受；**新功能 PR 暂不接收**，请先开 Issue 讨论设计。
 
-> **请注意**：此前基于 Flutter 的客户端（[Anson-Trio/BaiShou](https://github.com/Anson-Trio/BaiShou)）**已不再维护**；后续所有功能更新与版本发布均在本仓库 **BaiShou-Next** 进行（桌面 Electron + 移动 Expo 的 monorepo）。请 Star / Watch 本仓库以获取最新动态。
+> [!IMPORTANT]
+> **本仓库（二代同行仓 · 原 `BaiShou-Next`）已随《白守 2.0》正式发布完成历史使命并归档留念。**
+> 衷心感谢每一位在 1.x 阶段陪伴白守共同成长、提出宝贵建议与参与共建的朋友！所有历史代码、语录二创与 1.x 发行版均永久保留于此。
+> - **现役 2.0 正式版开源主仓（Windows + Android）：[https://github.com/foxletters-hq/BaiShou](https://github.com/foxletters-hq/BaiShou)**（欢迎前往新主仓点亮 Star 与提交反馈）
+> - **官方网站（国内满速下载与零基础图文教程）：[https://foxletters.com](https://foxletters.com)**
 
 #### 给 AI 编码工具
 
@@ -152,7 +156,7 @@ pnpm ci:check
 
 <!-- CONTRIBUTORS-WALL:END -->
 
-[查看完整贡献者列表](https://github.com/foxletters-hq/BaiShou-Next/graphs/contributors)
+[查看完整贡献者列表](https://github.com/foxletters-hq/BaiShou-Together/graphs/contributors)
 
 ---
 
@@ -196,7 +200,7 @@ pnpm ci:check
 
 完整条文见 [LICENSE](./LICENSE)。
 
-[github-contributors-shield]: https://img.shields.io/github/contributors/foxletters-hq/BaiShou-Next?logo=github
-[github-contributors-link]: https://github.com/foxletters-hq/BaiShou-Next/graphs/contributors
-[github-release-shield]: https://img.shields.io/github/v/release/foxletters-hq/BaiShou-Next?logo=github
-[github-release-link]: https://github.com/foxletters-hq/BaiShou-Next/releases/latest
+[github-contributors-shield]: https://img.shields.io/github/contributors/foxletters-hq/BaiShou-Together?logo=github
+[github-contributors-link]: https://github.com/foxletters-hq/BaiShou-Together/graphs/contributors
+[github-release-shield]: https://img.shields.io/github/v/release/foxletters-hq/BaiShou-Together?logo=github
+[github-release-link]: https://github.com/foxletters-hq/BaiShou-Together/releases/latest

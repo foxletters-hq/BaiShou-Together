@@ -1,4 +1,4 @@
-# 白守 Next (BaiShou Next)
+# 白守 · 二代同行歸檔倉 (BaiShou Together · 1.x Archive)
 
 [简体中文](../../README.md) | [繁體中文](README_TW.md) | [English](README_EN.md) | [日本語](README_JA.md)
 
@@ -10,7 +10,11 @@
 
 我們感謝每一位願意幫助白守的朋友。白守能走到今天，離不開你們的幫助與鞭策。若你願意參與，請先閱讀下方的 [貢獻指南](#貢獻指南)：**我們最歡迎 Bug 報告與文件改進**；Bug 修復 PR 視情況接受；**新功能 PR 暫不接收**，請先開 Issue 討論設計。
 
-> **請注意**：此前基於 Flutter 的客戶端（[Anson-Trio/BaiShou](https://github.com/Anson-Trio/BaiShou)）**已不再維護**；後續所有功能更新與版本發布均在本倉庫 **BaiShou-Next** 進行（桌面 Electron + 行動 Expo 的 monorepo）。請 Star / Watch 本倉庫以取得最新動態。
+> [!IMPORTANT]
+> **本倉庫（二代同行倉 · 原 `BaiShou-Next`）已隨《白守 2.0》正式發布完成歷史使命並歸檔留念。**
+> 衷心感謝每一位在 1.x 階段陪伴白守共同成長、提出寶貴建議與參與共建的朋友！所有歷史程式碼、語錄二創與 1.x 發行版均永久保留於此。
+> - **現役 2.0 正式版開源主倉（Windows + Android）：[https://github.com/foxletters-hq/BaiShou](https://github.com/foxletters-hq/BaiShou)**（歡迎前往新主倉點亮 Star 與提交回饋）
+> - **官方網站（國內滿速下載與零基礎圖文教學）：[https://foxletters.com](https://foxletters.com)**
 
 ---
 

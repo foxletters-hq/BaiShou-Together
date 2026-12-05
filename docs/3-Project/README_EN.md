@@ -1,4 +1,4 @@
-# BaiShou Next
+# BaiShou Together (1.x Archive)
 
 [简体中文](../../README.md) | [繁體中文](README_TW.md) | [English](README_EN.md) | [日本語](README_JA.md)
 
@@ -12,7 +12,11 @@
 
 We thank everyone who wants to help BaiShou grow. If you would like to contribute, please read [Contributing](#contributing) below first: **bug reports and documentation fixes are most welcome**; bug-fix PRs are accepted selectively; **new feature PRs are not accepted for now**—open an Issue to discuss design first.
 
-> **Important:** The previous Flutter client ([Anson-Trio/BaiShou](https://github.com/Anson-Trio/BaiShou)) is **no longer maintained**. All future features and releases happen in this repository **BaiShou-Next** (a monorepo for desktop Electron + mobile Expo). Please **Star / Watch** this repo for updates.
+> [!IMPORTANT]
+> **This repository (2nd-generation archive · formerly `BaiShou-Next`) has completed its historical mission and been archived as a keepsake following the official release of BaiShou 2.0.**
+> Our heartfelt thanks to everyone who walked with BaiShou through the 1.x era, shared thoughtful suggestions, and contributed together! All historical source code, quotes, fan creations, and 1.x releases remain preserved here permanently.
+> - **Active BaiShou 2.0 Open-Source Main Repository (Windows + Android): [https://github.com/foxletters-hq/BaiShou](https://github.com/foxletters-hq/BaiShou)** (Star & open feedback there!)
+> - **Official Website (High-speed downloads & beginner-friendly guides): [https://foxletters.com](https://foxletters.com)**
 
 ---
 
@@ -141,7 +145,7 @@ Thanks to everyone who has contributed time and energy to BaiShou—together, yo
 
 <!-- CONTRIBUTORS-WALL:END -->
 
-[View full contributors list](https://github.com/foxletters-hq/BaiShou-Next/graphs/contributors)
+[View full contributors list](https://github.com/foxletters-hq/BaiShou-Together/graphs/contributors)
 
 ---
 
@@ -185,7 +189,7 @@ This project is licensed under **AGPLv3** (GNU Affero General Public License v3.
 
 Full text: [LICENSE](../../LICENSE).
 
-[github-contributors-shield]: https://img.shields.io/github/contributors/foxletters-hq/BaiShou-Next?logo=github
-[github-contributors-link]: https://github.com/foxletters-hq/BaiShou-Next/graphs/contributors
-[github-release-shield]: https://img.shields.io/github/v/release/foxletters-hq/BaiShou-Next?logo=github
-[github-release-link]: https://github.com/foxletters-hq/BaiShou-Next/releases/latest
+[github-contributors-shield]: https://img.shields.io/github/contributors/foxletters-hq/BaiShou-Together?logo=github
+[github-contributors-link]: https://github.com/foxletters-hq/BaiShou-Together/graphs/contributors
+[github-release-shield]: https://img.shields.io/github/v/release/foxletters-hq/BaiShou-Together?logo=github
+[github-release-link]: https://github.com/foxletters-hq/BaiShou-Together/releases/latest
